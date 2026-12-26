@@ -5,7 +5,7 @@
 // Supabase — это не открытый прокси. Ключи посредник не хранит: приложение само
 // передаёт свой publishable/anon key в заголовке, как и при прямом подключении.
 
-const ALLOWED_PREFIXES = ["/auth/v1/", "/rest/v1/"];
+const ALLOWED_PREFIXES = ["/auth/v1/", "/rest/v1/", "/storage/v1/"];
 
 // Заголовки соединения не пересылаем — fetch выставит свои.
 const DROP_REQUEST_HEADERS = [
